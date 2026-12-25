@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "FlipFile – Resize Image to KB",
+  "short_name": "FlipFile",
+  "version": "1.0.0",
+  "description": "Resize and compress images to an exact KB size or exam preset (SSC, UPSC, NEET, PAN, US 2x2). Works offline; nothing is uploaded.",
+  "homepage_url": "https://flipfile.cc/",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Resize an image with FlipFile",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["contextMenus"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "minimum_chrome_version": "110"
+}

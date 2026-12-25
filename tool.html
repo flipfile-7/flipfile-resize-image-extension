@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FlipFile – Resize Image to KB</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="tool.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="https://flipfile.cc/" target="_blank" rel="noopener"><img src="icons/icon48.png" alt="" width="28" height="28"> FlipFile</a>
+    <span class="tag">Resize image to KB · works offline · nothing is uploaded</span>
+  </header>
+
+  <main>
+    <section class="card" id="pick">
+      <div id="drop" class="drop" tabindex="0">
+        <p class="big">Drop an image here</p>
+        <p>or <label class="link" for="file">choose a file</label>, or paste with Ctrl+V</p>
+        <input type="file" id="file" accept="image/*" hidden>
+      </div>
+      <div id="remote" class="remote" hidden>
+        <p>Load the image you right-clicked? Chrome will ask once to allow FlipFile to read images from <b id="remoteHost"></b>.</p>
+        <button id="loadRemote" class="btn">Load image</button>
+      </div>
+      <p id="loaded" class="muted" hidden></p>
+    </section>
+
+    <section class="card">
+      <label for="preset">What is it for?</label>
+      <select id="preset"></select>
+      <div class="row">
+        <div><label for="maxkb">Maximum size (KB)</label><input id="maxkb" type="number" min="5" max="5000" value="50"></div>
+        <div><label for="minkb">Minimum size (KB), optional</label><input id="minkb" type="number" min="0" max="5000" placeholder="None"></div>
+      </div>
+      <p id="presetNote" class="muted"></p>
+      <button id="go" class="btn primary" disabled>Make file</button>
+      <p id="status" class="muted" role="status"></p>
+    </section>
+
+    <section class="card" id="result" hidden>
+      <img id="preview" alt="Result preview">
+      <p id="info"></p>
+      <a id="download" class="btn primary" download>Download</a>
+      <p id="more" class="muted"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Your image is processed on your computer and is never uploaded. Photos never carry a mark; signatures, thumb impressions and general compressions include a small FlipFile.cc mark (remove it with <a href="https://flipfile.cc/pricing/" target="_blank" rel="noopener">Premium</a> on the website).</p>
+    <p>Always check the official notice for your form. More free tools: <a href="https://flipfile.cc/exam-photo-signature-resizer/" target="_blank" rel="noopener">exam photo &amp; signature tools</a> · <a href="https://flipfile.cc/compress-pdf/" target="_blank" rel="noopener">compress PDF</a> · <a href="https://flipfile.cc/heic-to-jpg/" target="_blank" rel="noopener">HEIC to JPG</a></p>
+  </footer>
+  <script src="tool.js"></script>
+</body>
+</html>
